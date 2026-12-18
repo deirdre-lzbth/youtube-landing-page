@@ -1,0 +1,760 @@
+/* ------- 01. Styles-Page Setup ------- */
+
+/* 1A. Universal Selector */
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+/* ------- 02. BODY ------- */
+
+/* 2A. Global Body Styles */
+
+body{
+    min-height: 100vh;
+
+    background-color: #ffffff;
+    color: #0f0f0f;
+
+    font-family: 'Roboto', Arial,sans-serif;
+}
+
+/* ------- 03. HEADER ------- */
+
+/* Header Frame Dimensions */
+.header {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+
+    display: flex;
+    align-items: center;
+
+    width: 100%;
+    height: 3.5rem;
+    padding: 0 1.5rem 0 1rem;
+    
+    background-color: #ffffff;
+    border-bottom: 1px solid #e5e5e5;
+}
+
+/* 3a. --- Logo (hdr lft) --- */
+/* 1. Logo container*/
+.logo {
+   display: flex;
+   align-items: center;
+
+   flex: 1 1 0;
+   min-width: 0;
+}
+
+/* 2. Menu Icon */
+
+.logo .material-symbols-outlined {
+    margin-right: 16px;
+    font-size: 24px;
+}
+
+/* 3. Brand Logo Img */
+.logo img {
+    width: 129px;
+    margin-right: 16px;
+}
+
+/* 4. Sup-txt (ZA) / Regional Label */
+.logo sup{
+    font-size: 10px;
+    align-self: flex-start;
+    margin-left: -18px;
+    margin-top: 15px;
+    
+    color: black;
+}
+
+/* 3b. --- Header Centre --- */
+/* 1. Centre Group */
+.header-centre {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+
+    flex: 0 1 40.625rem;
+    min-width: 0;
+    margin: 0 1rem;
+}
+
+/* 2. Search-Bar */
+.search-bar {
+    display: flex;
+    align-items: center;
+
+    flex: 1;
+    min-width: 0;
+    height: 2.5rem;
+
+    border: 1px solid #c6c6c6;
+    border-radius: 2rem;
+    overflow: hidden;
+
+    background-color: #ffffff;
+}
+
+/* 3. Search Input */
+.search-input {
+    flex: 1;
+    min-width: 0;
+    height: 100%;
+    padding: 0 1rem;
+
+    border: none;
+    outline: none;
+
+    background-color: #ffffff;
+    color: #0f0f0f;
+
+    font-family: inherit;
+    font-size: 1rem;
+}
+
+/* 4. Search Button */
+.search-submit {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    flex: 0 0 3.875rem;
+    height: 100%;
+
+    border: none;
+    border-left: 1px solid #d3d3d3;
+
+    background-color: #f8f8f8;
+    color: #0f0f0f;
+
+    cursor: pointer;
+}
+
+/* 5. Search Focus */
+.search-bar:focus-within {
+    border-color: #065fd4;
+}
+
+/* 6. Voice Search (mic) */
+.voice-search.icon-button{
+    background-color:  #f2f2f2;
+}
+
+/* Mobile Search  */
+.mobile-search-button{
+    display: none;
+}
+
+/* 3c. --- Right Group (hdr Rght) --- */
+/* 1. Rght Group */
+.header-actions {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 0.75em;
+
+    flex: 1 1 0;
+    min-width: 0;
+}
+
+/* 2. Create Pill */
+.create-button{
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.4em;
+
+    height: 2.25rem;
+    padding: 0 0.875rem;
+
+    border: none;
+    border-radius: 2rem;
+
+    background-color: #f2f2f2;
+    color: #0f0f0f;
+
+    font-family: inherit;
+    font-size: 0.875rem;
+    font-weight: 500;
+
+    white-space: nowrap;
+    cursor: pointer;
+}
+
+/* 3. Create Btn Icon */
+.create-button .material-symbols-outlined {
+    font-size: 1.5rem;
+}
+
+/* 4. Profile Avatar */
+.profile-avatar {
+
+    width: 2rem;
+    height: 2rem;
+
+    border: none;
+    border-radius: 50%;
+
+    background-color: transparent;
+}
+
+/* 3d. Shared Header Styles */
+/* 1. Icon Btns */
+.icon-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    flex-shrink: 0;
+    width: 2.5rem;
+    height: 2.5rem;
+
+    padding: 0;
+    border: none;
+    border-radius: 50%;
+
+    background-color: transparent;
+    color: #0f0f0f;
+
+    cursor: pointer;
+}    
+
+/* 2. Material Symbols */
+.material-symbols-outlined {
+    font-family: Material Symbols Outlined;
+    font-size: 1.5rem;
+    font-style: normal;
+    font-weight: normal;
+    line-height: 1;
+
+    display: inline-block;
+    white-space: nowrap;
+    font-feature-settings: "liga";
+}
+
+/* 3. Hover States */
+.icon-button:hover,
+.search-submit:hover,
+.create-button:hover {
+    background-color: #e5e5e5;
+}
+
+/* 4. Keyboard Focus */
+.icon-button:focus-visible,
+.create-button:focus-visible,
+.search-bar:focus-visible {
+    outline: 2px solid #065fd4;
+    outline-offset: 2px;
+}
+
+/* 5. Accessible Hidden Txt */
+.sr-only {
+    position: absolute;
+
+    width: 1px;
+    height: 0px;
+    padding: 0;
+    margin: -1px;
+
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+    border: 0;
+}
+
+/* ------- 04. PAGE LAYOUT ------- */
+
+/* 1. Grid Container */
+.page-layout {
+    display: grid;
+    grid-template-columns: 15rem minmax(0, 1fr);
+
+    min-height: calc(100vh - 3.5rem);
+}
+
+/* 4a. Side-Bar */
+/* 1. Side-bar Frame */
+.side-bar {
+    position: sticky;
+    top: 3.5rem;
+    align-self: start;
+
+    width: 100%;
+    height: calc(100vh - 3.5rem);
+    min-width: 0;
+    overflow-y: auto;
+
+    padding: 0 0.75rem 1rem;
+
+    background-color: #ffffff;
+    border-right: 1px solid #e5e5e5;
+
+    scrollbar-width: thin;
+}
+
+/* 2. Side-bar Navigation */
+.side-bar-nav {
+    display: flex;
+    flex-direction: column;
+}
+
+/* 3. Side-bar Sections */
+.side-bar-section {
+    padding: 0.5rem 0 0.75rem;
+
+    border-bottom: 1px solid #d9d9d9;
+}
+
+/* 4. Section Headings */
+.side-bar-heading {
+    display: flex;
+    align-items: center;
+    gap: 0.25rem;
+
+    padding: 0.5rem 0.75rem;
+
+    font-size: 0.875rem;
+    font-weight: 700;
+    line-height: 1.5;
+}
+
+/* 5.Heading Arrow */
+.side-bar-heading .material-symbols-outlined {
+    font-size: 1.25rem;
+}
+
+/* 6. Side-bar Links */
+.side-bar-link {
+    display: flex;
+    align-items: center;
+    gap: 1.25rem;
+
+    width: 100%;
+    min-height: 2.5rem;
+    padding: 0 0.75rem;
+
+    border: none;
+    border-radius: 0.65rem;
+
+    background-color: transparent;
+    color: #0f0f0f;
+
+    font-family: inherit;
+    font-size: 0.875rem;
+    font-weight: 400;
+
+    text-align: left;
+    text-decoration: none;
+    white-space: nowrap;
+    cursor: pointer;
+}
+
+/* 7. Side-bar Icons */
+.side-bar-link .material-symbols-outlined {
+    flex-shrink: 0;
+    font-size: 1.5rem;
+}
+
+/* 8. Active Link */
+.side-bar-link.is-active {
+    background-color: #f2f2f2;
+    font-weight: 500;
+}
+
+/* 9. Active Icon */
+.side-bar-link.is-active .material-symbols-outlined {
+    font-variation-settings: "FILL" 1;
+}
+
+/* 10. Side-bar Hover State */
+.side-bar-link:hover {
+    background-color: #f2f2f2;
+}
+
+/* 11. Side-bar Keyboard Focus */
+.side-bar-link:focus-visible {
+    outline: 2px solid #065fd4;
+    outline-offset: 2px;
+}
+
+/* 12. More from Youtube Icons (last section) */
+.side-bar-section:last-child {
+    border-bottom: none;
+}
+
+/* ------- 4b. MAIN ------- */
+
+/* 1. Main Frame */
+.main {
+    min-width: 0;
+    padding: 0 1.5rem 2rem;
+
+    background-color: #ffffff;
+}
+
+/* 2. Video Categories container */
+.categories {
+    position: sticky;
+    top: 3.5rem;
+    z-index: 20;
+
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+
+    width: 100%;
+    min-width: 0;
+    overflow-x: auto;
+
+    padding: 0.75rem 0;
+
+    background-color: #ffffff;
+
+    scrollbar-width: none;
+}
+
+/* 3. Hide Category Scrollbar */
+.categories::-webkit-scrollbar {
+    display: none;
+}
+
+/* 4. Category Chips */
+.category-chip {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    flex-shrink: 0;
+    gap: 0.25rem;
+
+    min-height: 2rem;
+    padding: 0.4rem 0.75rem;
+
+    border: none;
+    border-radius: 0.5rem;
+
+    background-color: #f2f2f2;
+    color: #0f0f0f;
+
+    font-family: inherit;
+    font-size: 0.875rem;
+    font-weight: 500;
+
+    white-space: nowrap;
+    cursor: pointer;
+}
+
+/* 5. Custom Feed Icon*/
+.category-custom .material-symbols-outlined {
+    font-size: 1.25rem;
+}
+
+/* 6. Active Category */
+.category-chip.is-active {
+    background-color: #0f0f0f;
+    color: #ffffff;
+    }
+
+/* 07. Category Hover */
+.category-chip:hover:not(.is-active) {
+    background-color: #e5e5e5;
+}
+
+/* 8. Category Keyboard Focus */
+.category-chip:focus-visible {
+    outline: 2px solid #065fd4;
+    outline-offset: 2px;
+}
+
+/*9. Video Grid */
+.videos {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+
+    gap: 1.5rem 1rem;
+
+    width: 100%;
+    min-width: 0;
+
+    padding-top: 1rem;
+}
+
+/* 10. Video Card */
+.video-card{
+    min-width: 0;
+}
+
+/* 11. Video Thumbnail Container */
+.video-thumbnail {
+    position: relative;
+
+    display: block;
+
+    width: 100%;
+    aspect-ratio: 16 / 9;
+
+    overflow: hidden;
+    border-radius: 0.75rem;
+
+    background-color: #f2f2f2;
+}
+
+/* 12. Video Thumbnail Image */
+.video-thumbnail img {
+    display: block;
+
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+
+    transition: transform 0.3s ease;
+}
+
+/* 12.1 Thumbnail Hover Effect */
+.video-thumbnail:hover img {
+    transform: scale(1.05)
+}
+/* 13. Video Duration */
+.video-duration {
+    position: absolute;
+    right: 0.5rem;
+    bottom: 0.5rem;
+
+    padding: 0.125rem 0.3rem;
+
+    border-radius: 0.25rem;
+
+    background-color: rgba(0, 0, 0, 0.8);
+    color: #ffffff;
+
+    font-size: 0.75rem;
+    font-weight: 500;
+    line-height: 1.2;
+}
+
+/* 14. Video Details Group */
+.video-details {
+    display: grid;
+    grid-template-columns: 2.25rem minmax(0, 1fr) 2rem;
+    align-items: start;
+    gap: 0.75rem;
+
+    margin-top: 0.75rem;
+}
+
+/* 15. Channel Avatar */
+.channel-avatar {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 2.25rem;
+    height: 2.25rem;
+
+    border-radius: 50%;
+
+    background-color: #303030;
+    color: #ffffff;
+
+    font-size: 0.875rem;
+    font-weight: 700;
+}
+
+/* 16. Video Description Container */
+.video-descritpion {
+    min-width: 0;
+}
+
+/* 17. Video Title */
+.video-title {
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 2;
+    line-clamp: 2;
+
+    overflow: hidden;
+
+    color: #0f0f0f;
+
+    font-size: 0.875rem;
+    font-weight: 700;
+    line-height: 1.4;
+
+    text-decoration: none;
+}
+
+/* 18. Video Title Hover */
+.video-title:hover {
+    text-decoration: underline;
+}
+
+/* 19. Channel Name */
+.video-channel {
+    margin-top: 0.25rem;
+
+    color: #606060;
+
+    font-size: 0.875rem;
+    line-height: 1.4;
+}
+
+/* 20. Video Statistics */
+.video-stats {
+    color: #606060;
+
+    font-size: 0.875rem;
+    line-height: 1.4;
+}
+
+/* 21. Video Options Button */
+.video-menu.icon-button {
+    width: 2rem;
+    height: 2rem;
+
+    border: none;
+    background-color: transparent;
+}
+
+/* 22. Video Options Hover */
+.video-menu.icon-button:hover {
+    background-color: #e5e5e5;
+}
+
+/* 23. Video Keyboard Focus */
+.video-thumbnail:focus-visible,
+.video-title:focus-visible {
+    outline: 2px solid #065fd4;
+    outline-offset: 2px;
+}
+
+
+/* ------- 05. RESPONSIVE ------- */
+/* 5a. Tablet */
+@media (max-width: 1000px) {
+
+    /* 1. Header Left + Right */
+
+    .logo,
+    .header-actions {
+        flex: 0 0 auto;
+    }
+
+    /* 2. Header Centre */
+    
+    .header-centre {
+        flex: 1 1 auto;
+        margin: 0 0 .75rem;
+    }
+
+    /* 3. Page Layout */
+
+    .page-layout {
+        grid-template-columns: 4.5rem minmax(0, 1fr);
+    }
+
+    /* 4. Side-bar Frame */
+    .side-bar {
+        padding: 0 0.25rem;
+    }
+
+    /* 5. Side-bar Headings */
+    .side-bar-heading {
+        display: none;
+    }
+
+    /* 6. Side-var Links */
+
+    .side-bar-link {
+        justify-content: center;
+        gap: 0;
+        padding: 0;
+    }
+
+    /* 7. Side-bar Links Labels */
+    .side-bar-link span {
+        position: absolute;
+
+        width: 1px;
+        height: 1px;
+        padding: 0;
+        margin: -1px;
+
+        overflow: hidden;
+        clip-path: inset(50%);
+        white-space: nowrap;
+    }
+
+    /* 8. Video Grid */
+    .videos {
+        grid-template-columns: repeat(2, minmax (0, 1fr));
+    }
+}
+
+
+/* 5b. Mobile */
+@media (max-width: 700px) {
+
+    /* 1. Header Frame */
+    .header {
+        padding: 0 0.75rem;
+    }
+
+    /* 2. Logo Icon */
+    .logo .material-symbols-outlined {
+        margin-right: 8px;
+    }
+
+    /* 3. Header Center */
+    .header-centre {
+        flex: 0 0 auto;
+        gap: 0;
+
+        margin-left: auto;
+        margin-right: 0;
+    }
+
+    /* 4. Hide Desktop Header Controls*/
+
+    .search-bar,
+    .voice-search,
+    .create-button {
+        display: none;
+    }
+
+    /* 5. mobile Search Button */
+
+    .mobile-search-button {
+        display: inline-flex;
+    }
+
+    /* 6. Header Actions */
+
+    .header-actions {
+        gap: 0.25rem;
+    }
+
+    /* 7. Page Layout */
+
+    .page-layout {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    /* 8. Hide Side-bar */
+
+    .side-bar {
+        display: none;
+    }
+
+    /* 9. Main spacing */
+    .main {
+        padding: 0 1rem 2rem;
+    }
+     
+}

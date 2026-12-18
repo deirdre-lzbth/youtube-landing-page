@@ -1,0 +1,714 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<!------------------------------------ 01. PAGE SETUP (document configuration, doc-title, font+icon resources, css stylesheet) ------------------------------------------------- -->
+
+<head>
+    <!-- 1A. Documenent Configuration -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+
+    <title>Youtube</title>
+
+</head>
+
+<!-- --------------------------------- 02. BODY (sections) ------------------------------------------------- -->
+
+        <!-- 3. Header -->
+        <!-- 4. Pg Layout -->
+        <!-- 5. Sidebar -->
+        <!-- 6. Main -->
+
+<body>
+    
+<!-- ------------------------------------- 3. Header ------------------------------------------------------- -->
+
+        <!-- 3a. Header Lft -->
+        <!-- 1. Menu Icon -->
+        <!-- 2. Brand Logo -->
+        <!-- 3. Sup-txt (ZA)-->
+
+        <!-- 3b. Header Cntr -->
+        <!-- 1. Search Bar -->
+        <!-- 2. Voice Search -->
+        <!-- 3. Mobile Search -->
+
+        <!-- 3c. Header Rght-->
+        <!-- 1. Create Btn -->
+        <!-- 2. Notifications -->
+        <!-- 3. Profile Avatar -->
+
+         
+   <header class="header">
+    
+    <!--  3A. Header Lft (logo) -->
+   
+        <div class="logo">
+
+            <i class="material-symbols-outlined" aria-hidden="true">menu</i>
+            <img src="https://www.vectorlogo.zone/logos/youtube/youtube-ar21.svg" alt="Youtube logo">
+            <sup>ZA</sup>
+
+        </div>
+
+       <!-- 3b. Header Center (Seach-bar + Voice Icons) -->
+
+        <div class="header-centre">
+
+            <!-- 1. search-bar -->
+            <form class="search-bar"
+                    role="search"
+                    action="https://www.youtube.com/results"
+                    method="get">
+
+                <input class="search-input"
+                        type="search"
+                        name="search_query"
+                        placeholder="Search"
+                        aria-label="Search videos">
+
+                <button class="search-submit" type="submit" aria-label="Search">
+                    <i class="material-symbols-outlined">search</i>
+                </button>   
+
+            </form> 
+
+            <!-- 2. voice search (mic) -->
+            <button class="voice-search icon-button" type="button" aria-label="Voice Search">
+                <i class="material-symbols-outlined" aria-hidden="true">mic</i>
+            </button>
+
+        </div>
+
+        <!-- 3c. Header Rght (nav-icons / actions) -->
+
+        <div class="header-actions">
+
+            <!-- 1. create btn -->
+            <button class="create-button" type="button">
+
+                <i class="material-symbols-outlined">add</i>
+                <span>Create</span>
+
+            </button>
+
+            <!-- 2. notifications -->
+            <button class="notifications icon-button" type="button" aria-label="Notifications">
+                <i class="material-symbols-outlined" aria-hidden="true">notifications</i>
+            </button>
+
+            <!-- 3. profile avatar (account) -->
+            <button class="profile-avatar icon-button" type="button" aria-label="Profile">
+                <i class="material-symbols-outlined">account_circle</i>
+            </button>
+
+        </div>
+
+   </header>
+
+
+<!-- ------------------------------------ 4. PAGE LAYOUT (Grid Conntainer) ---------------------------------------- -->
+        
+        <!-- 4a. Side-bar -->
+
+        <!-- 1. Browse              ( Home, Shorts, Subscriptions )  -->
+        <!-- 2. You (Library)       ( Your channel, History, Playlists, Watch later, Liked videos, Your vidoes, Downloads )  -->
+        <!-- 3. Explore             ( Music, Gaming, Podcasts, Show more )  -->
+        <!-- 4. More from Youtube   ( YouTube Premium, TouTube Music, YouTube Kids, YouTube Labs )  -->
+        
+        <!-- 4b. Main -->
+
+        <!-- 1. Video Categories    ( Custom feed, All, Music, Podcasts, Intelligence, Worship Music, Monetization, Music Workstations, Live, Wealth, Psychology, Study Skills, Recently Uploaded, New to You )  -->
+        <!-- 2. Video Grid          ( Video Card 1, Video Card 2, Video Card 3, Video Card 4, Video Card 5, Video Card 6, Video Card 7, Video Card 8, Video Card 9 )  -->
+
+
+    <div class="page-layout">
+
+        <!-- 4a. Side-bar -->
+
+        <aside class="side-bar">
+            
+            <nav class="side-bar-nav" aria-label="Side-bar navigation">
+
+                <!--  1. Browse -->
+                <section class="side-bar-section" aria-label="Browse">
+
+                    <!--  1.1 Home -->
+                    <a class="side-bar-link is-active" href="#">
+                            <i class="material-symbols-outlined" aria-hidden="true">home</i>
+                            <span>Home</span>
+                        </a>
+
+                    <!-- 1.2. Shorts -->
+                        <a class="side-bar-link" href="#">
+                            <i class="material-symbols-outlined" aria-hidden="true">play_circle</i>
+                            <span>Shorts</span>
+                        </a>
+
+                
+                    <!-- 1.3. Subscriptions -->
+                        <a class="side-bar-link" href="#">
+                            <i class="material-symbols-outlined" aria-hidden="true">subscriptions</i>
+                            <span>Subscriptions</span>
+                        </a>
+
+                </section>
+
+
+                    <!-- 2. You (Library) -->
+                <section class="side-bar-section" aria-label="You">
+
+                    <!-- 2.1 Section Heading -->
+                    <h2 class="side-bar-heading">
+                        You
+                        <i class="material-symbols-outlined" aria-hidden="true">chevron_right</i>
+                    </h2>
+
+
+                     <!-- 2.2 Your Channel -->
+                    <a class="side-bar-link" href="#">
+                        <i class="material-symbols-outlined" aria-hidden="true">account_box</i>
+                        <span>Your Channel</span>
+                    </a>
+
+
+                    <!-- 2.4 Playlists -->
+                    <a class="side-bar-link" href="#">
+                        <i class="material-symbols-outlined" aria-hidden="true">playlist_play</i>
+                        <span>Playlists</span>
+                    </a>
+
+
+                    <!-- 2.5 Watch Laters -->
+                    <a class="side-bar-link" href="#">
+                        <i class="material-symbols-outlined" aria-hidden="true">schedule</i>
+                        <span>Watch Later</span>
+                    </a>
+
+
+                    <!-- 2.6 Liked Videos -->
+                    <a class="side-bar-link" href="#">
+                        <i class="material-symbols-outlined" aria-hidden="true">thumb_up</i>
+                        <span>Liked Videos</span>
+                    </a>
+
+
+                    <!-- 2.7 YourVideos -->
+                    <a class="side-bar-link" href="#">
+                        <i class="material-symbols-outlined" aria-hidden="true">smart_display</i>
+                        <span>Your Videos</span>
+                    </a>
+
+
+                    <!-- 2.8 Downloads -->
+                    <a class="side-bar-link" href="#">
+                        <i class="material-symbols-outlined" aria-hidden="true">download</i>
+                        <span>Downloads</span>
+                    </a>
+
+
+                </section>
+
+
+                <!-- 3. Explore -->
+                <section class="side-bar-section" aria-label="Explore">
+
+
+                    <!-- 3.1 Section Heading -->
+                    <h2 class="side-bar-heading">Explore</h2>
+
+
+                    <!-- 3.2 Music -->
+                    <a class="side-bar-link" href="#">
+                        <i class="material-symbols-outlined" aria-hidden="true">music_note</i>
+                        <span>Your Videos</span>
+                    </a>
+
+
+                    <!-- 3.3 Gaming -->
+                    <a class="side-bar-link" href="#">
+                        <i class="material-symbols-outlined" aria-hidden="true">sports_esports</i>
+                        <span>Gaming</span>
+                    </a>
+
+
+                    <!-- 3.4 Podcasts -->
+                    <a class="side-bar-link" href="#">
+                        <i class="material-symbols-outlined" aria-hidden="true">podcasts</i>
+                        <span>Podcasts</span>
+                    </a>
+
+
+                    <!-- 3.4 Show More -->
+                    <button class="side-bar-link side-bar-button" type="button">
+                        <i class="material-symbols-outlined" aria-hidden="true">keyboard_arrow_down</i>
+                        <span>Show More</span>
+                    </button>
+
+                </section>
+
+
+                <!-- 4. More from Youtube -->
+                <section class="side-bar-section" aria-label="More from Youtube">
+
+                    <!-- 4.1 Section Heading -->
+                    <h2 class="side-bar-heading">More from YouTube</h2>
+
+
+                    <!-- 4.2 YouTube Premium -->
+                    <a class="side-bar-link" href="https://www.youtube.com/premium">
+                        <i class="material-symbols-outlined" aria-hidden="true">smart_display</i>
+                        <span>YouTube Premium</span>
+                    </a>
+
+
+                    <!-- 4.3 YouTube Music -->
+                    <a class="side-bar-link" href="https://music.youtube.com/">
+                        <i class="material-symbols-outlined" aria-hidden="true">play_circle</i>
+                        <span>YouTube Music</span>
+                    </a>
+
+
+                    <!-- 4.4 YouTube Kids -->
+                    <a class="side-bar-link" href="https://www.youtubekids.com/">
+                        <i class="material-symbols-outlined" aria-hidden="true">smart_display</i>
+                        <span>YouTube Kids</span>
+                    </a>
+
+
+                    <!-- 4.5 YouTube Labs -->
+                    <a class="side-bar-link" href="#">
+                        <i class="material-symbols-outlined" aria-hidden="true">science</i>
+                        <span>YouTube Labs</span>
+                    </a>
+
+
+                </section>
+
+
+                <!-- 5. Study Shortcuts -->
+                <section class="side-bar-section" aria-label="Study Shortcuts">
+
+
+                    <!-- 5.1 Section Heading -->
+                    <h2 class="side-bar-heading">Study Shortcuts</h2>
+
+
+                    <!-- 5.2 HTML&CSS -->
+                    <a class="side-bar-link" href="www.youtube.com/results?search_query=HTML+CSS+turorial">
+                        <i class="material-symbols-outlined" aria-hidden="true">play_cirlce</i>
+                        <span>HTML &amp; CSS</span>
+                    </a>
+
+
+                    <!-- 5.3 JavaScript -->
+                    <a class="side-bar-link" href="www.youtube.com/results?search_query=JavaScript+turorial">
+                        <i class="material-symbols-outlined" aria-hidden="true">lay_circle</i>
+                        <span>JavaScript</span>
+                    </a>
+
+
+                    <!-- 5.4 Figma Tuts -->
+                    <a class="side-bar-link" href="www.youtube.com/results?search_query=Figma+turorial">
+                        <i class="material-symbols-outlined" aria-hidden="true">play_circle</i>
+                        <span>Figma Tutorials</span>
+                    </a>
+
+                </section>
+
+
+            </nav>
+
+
+        </aside>
+    
+        <!-- 4B. Main (section)  -->
+        <main class="main">
+
+            <!-- 1. Video Categories -->
+            <div class="categories" role="group" aria-label="Video categories">
+
+                <!-- 1.1 Custom Feed -->
+                <button class="category-chip category-custom" type="button">
+                    <i class="material-symbols-outlined" aria-hidden="true">add</i>
+                    <span>Custom feed</span>
+                </button>
+
+                <!-- 1.2 All -->
+                <button class="category-chip is-active" type="button" aria-pressed="true">All</button>
+
+                <!-- 1.3 Podcasts -->
+                <button class="category-chip" type="button">Podcasts</button>
+
+                <!-- 1.4 Worship Music -->
+                <button class="category-chip" type="button">Worship Music</button>
+
+                <!-- 1.5 Web Dev -->
+                <button class="category-chip" type="button">Web Development</button>
+
+                <!-- 1.6 UI Design -->
+                <button class="category-chip" type="button">User Interface Designc</button>
+
+                <!-- 1.7 Intelligence -->
+                <button class="category-chip" type="button">Intelligence</button>
+
+                <!-- 1.8 Psychology-->
+                <button class="category-chip" type="button">Psychology</button>
+
+                <!-- 1.9 Theology -->
+                <button class="category-chip" type="button">Theology</button>
+
+                <!-- 1.10. Health -->
+                <button class="category-chip" type="button">Health</button>
+
+                <!-- 1.11. Fitness -->
+                <button class="category-chip" type="button">Fitness</button>
+
+                <!-- 1.12. Study Skills -->
+                <button class="category-chip" type="button">Study Skills</button>
+
+                <!-- 1.13. Recenttly Uploaded -->
+                <button class="category-chip" type="button">Recently Uploaded</button>
+
+                <!-- 1.14. New to You -->
+                <button class="category-chip" type="button">New to You</button>
+
+            </div>
+
+
+            <!-- 2. Video Grid -->
+            <div class="videos">
+
+
+                <!-- 2.1. Video Card 01: Temu -->
+
+                <article class="video-card">
+
+                    <a class="video-thumbnail" href="https://www.youtube.com/watch?v=JQqLCcgOxfo" target="_blank" rel="noopener noreferrer" aria-label="Watch The Temu Situation Gets Worse">
+
+                        <img src="./assets/1-imgs/1-temu.jpg" alt="The Temu Situation Gets Worse" loading="lazy">
+                        <span class="vide0-duration">14:15</span>
+
+                    </a>
+
+                    <div class=" video-details">
+                        <span class="channel-avatar" aria-hidden="true">L</span>
+
+                        <div class="video-description">
+
+                            <a class="video-title" href="https://www.youtube.com/watch?v=JQqLCcgOxfo" target="_blank" rel="noopener noreferrer">
+                                The Temu Situation Gets Worse...
+                            </a>
+
+                            <p class="video-channel">Logically Answered</p>
+                            <p class="video-stats">504K views 4 days ago</p>
+
+                        </div>
+
+                        <button class="video-menu ion-button" type="button" aria-label="More options for the Temu video">
+                           
+                            <i class="material-symbols-outlined" aria-hidden="true">more_vert</i>
+
+                        </button>
+
+                    </div>
+
+                </article>
+
+
+                <!-- 2.2. Video Card 02: AI Cyber War -->
+
+                <article class="video-card">
+
+                    <a class="video-thumbnail" href="https://www.youtube.com/watch?v=XuJfRprw1ak" target="_blank" rel="noopener noreferrer" aria-label="Watch AI Cyber War Has Begun">
+
+                        <img src="./assets/1-imgs/2-alex.jpg" alt="Watch AI Cyber War Has Begun" loading="lazy">
+                        <span class="vidoe-duration">23:02</span>
+
+                    </a>
+
+                    <div class=" video-details">
+                        <span class="channel-avatar" aria-hidden="true">A</span>
+
+                        <div class="video-description">
+
+                            <a class="video-title" href="https://www.youtube.com/watch?v=XuJfRprw1ak" target="_blank" rel="noopener noreferrer">
+                                AI Cyber War Has begun, It's Going to Get Worse Before It Gets Better
+                            </a>
+
+                            <p class="vidoe-channel">Alex Kal</p>
+                            <p class="vidoe-stats">1.2M views 4 days ago</p>
+
+                        </div>
+
+                        <button class="video-menu ion-button" type="button" aria-label="More options for AI Cyber War">
+                           
+                            <i class="material-symbols-outlined" aria-hidden="true">more_vert</i>
+
+                        </button>
+
+                    </div>
+
+                </article>
+
+
+                <!-- 2.3. Video Card 03: Intimate Worship -->
+
+                <article class="video-card">
+
+                    <a class="video-thumbnail" href="https://www.youtube.com/watch?v=OBd5Oy0UIJY" target="_blank" rel="noopener noreferrer" aria-label="Watch Itimate Worship with Florence Kisiwaa">
+
+                        <img src="./assets/1-imgs/3-florence.jpg" alt="Watch Itimate Worship with Florence Kisiwaa" loading="lazy">
+                        <span class="vidoe-duration">1:43:03</span>
+
+                    </a>
+
+                    <div class=" video-details">
+                        <span class="channel-avatar" aria-hidden="true">A</span>
+
+                        <div class="video-description">
+
+                            <a class="video-title" href="https://www.youtube.com/watch?v=OBd5Oy0UIJY" target="_blank" rel="noopener noreferrer">
+                                2 Hours of Intimate Worship | Journey with us
+                            </a>
+
+                            <p class="vidoe-channel">Florence Kisiwaa</p>
+                            <p class="vidoe-stats">119K views 8 months ago</p>
+
+                        </div>
+
+                        <button class="video-menu ion-button" type="button" aria-label="More options for Intimate Worship">
+                           
+                            <i class="material-symbols-outlined" aria-hidden="true">more_vert</i>
+
+                        </button>
+
+                    </div>
+
+                </article>
+
+
+                <!-- 2.4. Video Card 04: Youtube Tutorial -->
+
+                <article class="video-card">
+
+                    <a class="video-thumbnail" href="https://www.youtube.com/watch?v=qyBQ7n8-MlY" target="_blank" rel="noopener noreferrer" aria-label="Watch Build the YouTube Homepage Clones">
+
+                        <img src="./assets/1-imgs/4-youtube.jpg" alt="Practcal Web Dev Youtube Build Homepage Clone video thumbnail" loading="lazy">
+                        <span class="vidoe-duration">2:15:42</span>
+
+                    </a>
+
+                    <div class=" video-details">
+                        <span class="channel-avatar" aria-hidden="true">P</span>
+
+                        <div class="video-description">
+
+                            <a class="video-title" href="https://www.youtube.com/watch?v=qyBQ7n8-MlY" target="_blank" rel="noopener noreferrer">
+                                Build the YouTube Homepage Clone with HTML & CSS (Full Course)
+                            </a>
+
+                            <p class="video-channel">Practical Web Dev</p>
+                            <p class="video-stats">855K views 1 year ago</p>
+
+                        </div>
+
+                        <button class="video-menu icon-button" type="button" aria-label="More options for Youtube Homepage build">
+                           
+                            <i class="material-symbols-outlined" aria-hidden="true">more_vert</i>
+
+                        </button>
+
+                    </div>
+
+                </article>
+
+                <!-- 2.5. Video Card 05: Johnny Harris -->
+
+                <article class="video-card">
+
+                    <a class="video-thumbnail" href="https://www.youtube.com/watch?v=APjIt7ig9QU" target="_blank" rel="noopener noreferrer" aria-label="Watch Johnny Harris on What Now withTrevor Noah">
+
+                        <img src="./assets/1-imgs/5-trevor.jpg" alt="Johnny Harris interview video thumbnail" loading="lazy">
+                        <span class="video-duration">1:51:11</span>
+
+                    </a>
+
+                    <div class=" video-details">
+                        <span class="channel-avatar" aria-hidden="true">T</span>
+
+                        <div class="video-description">
+
+                            <a class="video-title" href="https://www.youtube.com/watch?v=APjIt7ig9QU" target="_blank" rel="noopener noreferrer">
+                                Johnny Harris: Why I Walked Away From YouTube Explainers
+                            </a>
+
+                            <p class="video-channel">Trevor Noah</p>
+                            <p class="video-stats">420K views 5 days ago</p>
+
+                        </div>
+
+                        <button class="video-menu icon-button" type="button" aria-label="More options for Jonny Harris interview">
+                           
+                            <i class="material-symbols-outlined" aria-hidden="true">more_vert</i>
+
+                        </button>
+
+                    </div>
+
+                </article>
+
+
+                <!-- 2.6. Video Card 06: Yes Theory -->
+
+                <article class="video-card">
+
+                    <a class="video-thumbnail" href="https://www.youtube.com/watch?v=UQPVJVRFaqs" target="_blank" rel="noopener noreferrer" aria-label="Watch Inside the Country Nobody is Allowed to Visit">
+
+                        <img src="./assets/1-imgs/6-yes-theory.jpg" alt="Yes Theory travel documentary thumbnail" loading="lazy">
+                        <span class="video-duration">43:09</span>
+
+                    </a>
+
+                    <div class=" video-details">
+                        <span class="channel-avatar" aria-hidden="true">Y</span>
+
+                        <div class="video-description">
+
+                            <a class="video-title" href="https://www.youtube.com/watch?v=UQPVJVRFaqs" target="_blank" rel="noopener noreferrer">
+                                Inside the Country Nobody is Allowed to Visit (hardest place we ever filmed)
+                            </a>
+
+                            <p class="video-channel">Trevor Noah</p>
+                            <p class="video-stats">8.4M views 2 weeks ago</p>
+
+                        </div>
+
+                        <button class="video-menu icon-button" type="button" aria-label="More options for Yes Theory documentary">
+                           
+                            <i class="material-symbols-outlined" aria-hidden="true">more_vert</i>
+
+                        </button>
+
+                    </div>
+
+                </article>
+
+
+                <!-- 2.6. Video Card 07: ABDC Performance Finale -->
+
+                <article class="video-card">
+
+                    <a class="video-thumbnail" href="https://www.youtube.com/watch?v=uVisVEQC5Wo" target="_blank" rel="noopener noreferrer" aria-label="Watch sFysh N Chicks, Jabbawockez, & Kaba Modern video thumbnail">
+
+                        <img src="./assets/1-imgs//7-jabbawokeez.jpg" alt="Fysh N Chicks, Jabbawockez, & Kaba Modern video thumbnail" loading="lazy">
+                        <span class="video-duration">2:29</span>
+
+                    </a>
+
+                    <div class=" video-details">
+                        <span class="channel-avatar" aria-hidden="true">J</span>
+
+                        <div class="video-description">
+
+                            <a class="video-title" href="https://www.youtube.com/watch?v=uVisVEQC5Wo" target="_blank" rel="noopener noreferrer">
+                                Fysh N Chicks, Jabbawockez, & Kaba Modern * Performance Finale
+                            </a>
+
+                            <p class="video-channel">ABDCFanS01V1</p>
+                            <p class="video-stats">59K views 16 yrs ago</p>
+
+                        </div>
+
+                        <button class="video-menu icon-button" type="button" aria-label="More options for ABDC Performance Finale">
+                           
+                            <i class="material-symbols-outlined" aria-hidden="true">more_vert</i>
+
+                        </button>
+
+                    </div>
+
+                </article>
+
+                <!-- 2.8. Video Card 07: ABDC Performance Finale -->
+
+                <article class="video-card">
+
+                    <a class="video-thumbnail" href="https://www.youtube.com/watch?v=uVisVEQC5Wo" target="_blank" rel="noopener noreferrer" aria-label="Watch sFysh N Chicks, Jabbawockez, & Kaba Modern video thumbnail">
+
+                        <img src="./assets/1-imgs//7-jabbawokeez.jpg" alt="Fysh N Chicks, Jabbawockez, & Kaba Modern video thumbnail" loading="lazy">
+                        <span class="video-duration">2:29</span>
+
+                    </a>
+
+                    <div class=" video-details">
+                        <span class="channel-avatar" aria-hidden="true">J</span>
+
+                        <div class="video-description">
+
+                            <a class="video-title" href="https://www.youtube.com/watch?v=uVisVEQC5Wo" target="_blank" rel="noopener noreferrer">
+                                Fysh N Chicks, Jabbawockez, & Kaba Modern * Performance Finale
+                            </a>
+
+                            <p class="video-channel">ABDCFanS01V1</p>
+                            <p class="video-stats">59K views 16 yrs ago</p>
+
+                        </div>
+
+                        <button class="video-menu icon-button" type="button" aria-label="More options for ABDC Performance Finale">
+                           
+                            <i class="material-symbols-outlined" aria-hidden="true">more_vert</i>
+
+                        </button>
+
+                    </div>
+
+                </article>
+
+
+                <!-- 2.9. Video Card 07: ABDC Performance Finale -->
+
+                <article class="video-card">
+
+                    <a class="video-thumbnail" href="https://www.youtube.com/watch?v=uVisVEQC5Wo" target="_blank" rel="noopener noreferrer" aria-label="Watch sFysh N Chicks, Jabbawockez, & Kaba Modern video thumbnail">
+
+                        <img src="./assets/1-imgs//7-jabbawokeez.jpg" alt="Fysh N Chicks, Jabbawockez, & Kaba Modern video thumbnail" loading="lazy">
+                        <span class="video-duration">2:29</span>
+
+                    </a>
+
+                    <div class=" video-details">
+                        <span class="channel-avatar" aria-hidden="true">J</span>
+
+                        <div class="video-description">
+
+                            <a class="video-title" href="https://www.youtube.com/watch?v=uVisVEQC5Wo" target="_blank" rel="noopener noreferrer">
+                                Fysh N Chicks, Jabbawockez, & Kaba Modern * Performance Finale
+                            </a>
+
+                            <p class="video-channel">ABDCFanS01V1</p>
+                            <p class="video-stats">59K views 16 yrs ago</p>
+
+                        </div>
+
+                        <button class="video-menu icon-button" type="button" aria-label="More options for ABDC Performance Finale">
+                           
+                            <i class="material-symbols-outlined" aria-hidden="true">more_vert</i>
+
+                        </button>
+
+                    </div>
+
+                </article>
+
+
+            </div>
+
+        </main>
+      
+    </div>
+  
+</body>
+</html>
